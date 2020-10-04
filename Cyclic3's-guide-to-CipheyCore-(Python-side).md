@@ -1,5 +1,5 @@
 # Python interface structure (or lack thereof)
-All of the functions exposed to python have their C++ version in the main interface header, located at [include/ciphey/swig.hpp](https://github.com/Ciphey/CipheyCore/blob/master/include/ciphey/swig.hpp). The type conversion should be fairly inuitive (`bytes_*_t` convert to/from python's `bytes`, `string_*_t` convert to/from python's `string`), but if you need more detail, check out the headers ending in `.swig.hxx` in [include/ciphey](https://github.com/Ciphey/CipheyCore/blob/master/include/ciphey) and the basic type aliases at [include/ciphey/typemaps.hpp](https://github.com/Ciphey/CipheyCore/blob/master/include/ciphey/typemaps.hpp) to see the implementation of the other types, as well as the typemaps in [the swig configuration file](https://github.com/Ciphey/CipheyCore/blob/master/py/python.i).
+All of the functions exposed to python have their C++ version in the main interface header, located at [include/ciphey/swig.hpp](https://github.com/Ciphey/CipheyCore/blob/master/include/ciphey/swig.hpp). The type conversion should be fairly intuitive (`bytes_*_t` convert to/from python's `bytes`, `string_*_t` convert to/from python's `string`), but if you need more detail, check out the headers ending in `.swig.hxx` in [include/ciphey](https://github.com/Ciphey/CipheyCore/blob/master/include/ciphey) and the basic type aliases at [include/ciphey/typemaps.hpp](https://github.com/Ciphey/CipheyCore/blob/master/include/ciphey/typemaps.hpp) to see the implementation of the other types, as well as the typemaps in [the swig configuration file](https://github.com/Ciphey/CipheyCore/blob/master/py/python.i).
 
 ## Stats
 All of the statistical functions exposed to python are done so through the main interface header. 
@@ -23,7 +23,7 @@ A `*_crack` function exists for each cipher, which returns a list of candidates 
 
 `*_detect` attempts to determine the likelihood that a given ciphertext was created using the cipher.
 
-Other cipher-specific functions include functions to attempt to guess the length of the ley.
+Other cipher-specific functions include functions to attempt to guess the length of the key.
 
-## AuSeach
+## AuSearch
 This heaving pile of rubbish tries to optimise the search order for Ciphey. It does this in like the least efficient way possible. It's probably better that I don't document it, so that someone burns it to the ground and starts again.
